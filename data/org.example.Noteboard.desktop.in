@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Noteboard
+Comment=Personal offline notes and tasks manager
+Exec=noteboard
+Icon=accessories-text-editor
+Terminal=false
+Type=Application
+Categories=GTK;GNOME;Utility;Office;
+StartupNotify=true
+StartupWMClass=org.example.Noteboard
+Keywords=Notes;Tasks;Todo;Personal;Organizer;

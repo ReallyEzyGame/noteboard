@@ -1,0 +1,10 @@
+#!@PYTHON@
+import os
+import sys
+
+os.environ.setdefault("NOTEBOARD_DATA_DIR", "@PKGDATADIR@")
+
+from noteboard.main import main
+
+if __name__ == "__main__":
+    sys.exit(main())
